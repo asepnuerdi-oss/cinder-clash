@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Clash — Duel of the Ember Twins</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14082a; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #f3f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  h1 { margin: 14px 0 2px; font-size: 22px; letter-spacing: 1px; }
+  h1 span { color: #ffd166; }
+  p.sub { margin: 0 0 10px; color: #d1d5db; font-size: 13px; }
+  #wrap {
+    width: min(960px, 96vw);
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 0 0 3px #3a1c5e, 0 18px 50px rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  canvas { width: 100%; height: 100%; display: block; background: #2b1055; }
+  .controls {
+    width: min(960px, 96vw);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    margin: 12px 0 20px;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  .controls b { color: #ffd166; }
+  .controls kbd {
+    background: #312e81;
+    border: 1px solid #6d28d9;
+    border-bottom-width: 3px;
+    border-radius: 5px;
+    padding: 0 6px;
+    font-family: inherit;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<h1>CINDER <span>CLASH</span> — Duel of the Ember Twins</h1>
+<p class="sub">A two-player fighting game. Best of three rounds. First to two round wins takes the match.</p>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<div class="controls">
+  <div>
+    <b>Player 1 — RAKA, Ember Knight</b><br>
+    <kbd>A</kbd> <kbd>D</kbd> move &nbsp; <kbd>W</kbd> jump &nbsp; <kbd>S</kbd> block<br>
+    <kbd>F</kbd> Ember Jab &nbsp; <kbd>G</kbd> Cinder Roundhouse &nbsp; <kbd>H</kbd> Volcano Burst (full meter)
+  </div>
+  <div>
+    <b>Player 2 — NARA, Storm Dancer</b><br>
+    <kbd>←</kbd> <kbd>→</kbd> move &nbsp; <kbd>↑</kbd> jump &nbsp; <kbd>↓</kbd> block<br>
+    <kbd>K</kbd> Ember Jab &nbsp; <kbd>L</kbd> Cinder Roundhouse &nbsp; <kbd>;</kbd> Volcano Burst (full meter)
+  </div>
+  <div><b>Start:</b> <kbd>Enter</kbd> or click START &nbsp;·&nbsp; <b>Rematch:</b> <kbd>R</kbd> or click REMATCH</div>
+  <div><b>Sound:</b> <kbd>M</kbd> mute &nbsp;·&nbsp; Blocking chips only 1–3 damage &nbsp;·&nbsp; Hits build meter</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
